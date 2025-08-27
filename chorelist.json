@@ -1,0 +1,9 @@
+{
+    "chorelist_version": 1,
+    "version": "1.1",
+    "name": "Choreslist",
+    "action": {
+        "default_popup": "chores.html",
+        "default_icon": "chores image.png"
+    }
+}
